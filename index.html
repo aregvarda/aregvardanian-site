@@ -240,19 +240,19 @@
 <main id="main" class="wrap">
   <section id="about">
     <h2>About</h2>
-    <p>My interest in technology dependence grew out of building software. At a university clinical centre, I interviewed doctors and administrators about how they scheduled appointments and kept patient records. We could decide what the system needed to do. Whether we could change it later depended in part on our choices of suppliers.</p>
-    <p>I now study similar decisions in public software projects in Europe and AI programmes in the Gulf. I use technical reports, contracts and government records to work out who sets priorities, who provides the infrastructure and who can make changes once a system is in use.</p>
+    <p>At RUDN University’s clinical centre, I interviewed doctors and administrators about how they booked appointments and updated patient records. Their answers helped us decide what the software needed to do. How easily we could change it later depended in part on which suppliers we chose.</p>
+    <p>That experience got me interested in how organisations come to depend on particular suppliers. I now study who sets priorities for public software in Europe and who controls the infrastructure behind AI projects in the Gulf.</p>
   </section>
   <section id="techdep">
     <h2>TechDep</h2>
     <p class="subhead"><a href="https://techdep.org/">Technology Dependency Atlas</a> · Founder and independent researcher</p>
-    <p>I built TechDep so that a reader can start with one product and trace the companies, public bodies and investors behind it. Each record links back to a source. I distinguish investment plans from completed transactions and keep track of relationships that have ended.</p>
+    <p>Starting with a single product, you can trace the companies that supply it, the investors who back them and the public bodies involved. Each entry links to a source. The atlas distinguishes investment plans from completed transactions and flags relationships that have ended.</p>
     <aside aria-label="Example from TechDep">
       <h3>Who supplies GOV.UK Chat?</h3>
-      <p>The <a href="https://insidegovuk.blog.gov.uk/2026/05/15/developing-gov-uk-chat-our-data-science-and-ai-engineering-journey/">UK government’s engineering team</a> describes an application hosted on AWS that uses models from Anthropic. Its <a href="https://docs.publishing.service.gov.uk/manual/govuk-chat.html">technical manual</a> identifies Amazon Bedrock as the service used to access the models.</p>
-      <p>I record those three relationships separately. The sources identify the suppliers, but leave open how much it would cost to replace any of them.</p>
+      <p>According to the <a href="https://insidegovuk.blog.gov.uk/2026/05/15/developing-gov-uk-chat-our-data-science-and-ai-engineering-journey/">UK government’s engineering team</a>, GOV.UK Chat runs on Amazon Web Services and uses language models from Anthropic. Its <a href="https://docs.publishing.service.gov.uk/manual/govuk-chat.html">technical manual</a> explains how the application connects to those models through Amazon Bedrock.</p>
+      <p>I keep those three roles separate in TechDep. Estimating the cost of switching suppliers would take more evidence than these documents provide.</p>
     </aside>
-    <p><a href="https://doi.org/10.5281/zenodo.25615488">Version 51</a> contains <strong>7,134 relationship records</strong> across <strong>2,258 public profiles</strong>. The ten language editions share the same record identifiers. I use Python to check that they match.</p>
+    <p><a href="https://doi.org/10.5281/zenodo.25615488">Version 51</a> contains <strong>7,134 relationship records</strong> across <strong>2,258 public profiles</strong>. I use Python to check that each record has the same identifier in all ten languages.</p>
     <p class="linkrow"><a href="https://techdep.org/database">Explore the database</a><a href="https://techdep.org/methodology">Methods and downloads</a><a href="https://techdep.org/research">Research briefs</a></p>
     <dl class="references">
       <div><dt>Data and code</dt><dd><a href="https://doi.org/10.5281/zenodo.25400119">Zenodo archive</a> · <a href="https://github.com/aregvarda/techdep-data">GitHub</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></dd></div>
@@ -264,16 +264,16 @@
     <h3 class="group" id="preprints">Working papers · 2026</h3>
     <ol class="papers">
       <li><h4><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7253718">Who Governs Sovereign Software? Funding Instruments and Administrative Authority in France and Germany</a></h4>
-        <p>Who decides which features get built? I traced 22 decisions and events in the development of LaSuite and openDesk. In France, agencies that help fund LaSuite have a say in its priorities. In Germany, agencies commission specific changes from the state-owned company ZenDiS.</p><a class="source" href="https://doi.org/10.2139/ssrn.7253718">SSRN preprint · 10.2139/ssrn.7253718</a></li>
+        <p>In France, agencies that help fund LaSuite can influence which features get built. German agencies commission specific work on openDesk from ZenDiS, a state-owned company. I compared 22 entries in the public record to see how each funding arrangement shapes those decisions.</p><a class="source" href="https://doi.org/10.2139/ssrn.7253718">SSRN preprint · 10.2139/ssrn.7253718</a></li>
       <li><h4><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7253719">National AI as Political Attribution: How National Labels Compress Distributed Production in the UAE’s Falcon and Jais Programs</a></h4>
-        <p>I traced the people, institutions and computing infrastructure behind two language models. One contract for the operation of a supercomputer took effect after the first release of Jais. That timing matters when identifying who controlled the original training run.</p><a class="source" href="https://doi.org/10.2139/ssrn.7253719">SSRN preprint · 10.2139/ssrn.7253719</a></li>
+        <p>To trace how the teams behind the UAE’s Falcon and Jais models divided the work, I read technical reports alongside company filings. The contract between G42 and Cerebras for the Condor Galaxy 1 supercomputer took effect after the first release of Jais, too late to establish who controlled the original training run.</p><a class="source" href="https://doi.org/10.2139/ssrn.7253719">SSRN preprint · 10.2139/ssrn.7253719</a></li>
       <li><h4><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7058299">Rent without Labour: AI Infrastructure and the Labour Test of Gulf Diversification</a></h4>
-        <p>Saudi and Emirati records describe new computing capacity in detail. How much do they tell us about the jobs that citizens take up as a result? I examine what these records can establish about economic diversification.</p><a class="source" href="https://doi.org/10.2139/ssrn.7058299">SSRN preprint · 10.2139/ssrn.7058299</a></li>
+        <p>Saudi Arabia and the UAE publish detailed figures on the computing capacity they are building. The same records rarely say how many citizens work in jobs that use AI. That gap makes it difficult to judge how far these investments have diversified employment.</p><a class="source" href="https://doi.org/10.2139/ssrn.7058299">SSRN preprint · 10.2139/ssrn.7058299</a></li>
       <li><h4><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7535158">Does Releasing a Fix Mean the Issue Is Resolved? Evidence from Weather Data Services</a></h4>
-        <p>A developer can release a fix before it reaches the people who need it. In four cases involving weather data services, I followed the path from a code change to distribution and the next report from users.</p><a class="source" href="https://doi.org/10.2139/ssrn.7535158">SSRN preprint · 10.2139/ssrn.7535158</a></li>
+        <p>The developers of Herbie, a tool for working with weather data, released a proposed fix while the issue was still marked as open. Across four cases, I checked code changes and release histories against user reports to see whether the fixes had worked.</p><a class="source" href="https://doi.org/10.2139/ssrn.7535158">SSRN preprint · 10.2139/ssrn.7535158</a></li>
     </ol>
     <h3 class="group" id="articles">Journal articles</h3>
-    <p class="note">Published in Russian. Select a title to see the original.</p>
+    <p class="note">Select a title to see the original in Russian.</p>
     <ol class="papers journals">
       <li><details><summary>Technological Innovation and the Competitiveness of Russian Industry</summary><p lang="ru">Оценка особенностей влияния технологических инновационных процессов на конкурентоспособность российских промышленных предприятий</p></details>
         <p><cite>Bulletin of Economic Security</cite>, 2024, no. 3, pp. 184–187.</p>
@@ -289,17 +289,17 @@
   <section id="research">
     <h2>Research</h2>
     <h3>What happens after public funding for AI ends?</h3>
-    <p>I am studying what small firms can still do with an AI product once a grant runs out. A company may continue to sell the product while relying on a partner to retrain the model or adapt it for a new customer. I want to understand which decisions during the grant period give a firm the ability to make those changes itself.</p>
+    <p>A small firm can keep selling an AI product long after its grant runs out. Retraining the model for a new customer may still require help from the original technology partner. I’m studying which decisions during the grant period help a firm learn to do that work itself.</p>
     <h3>Methods</h3>
-    <p>I compare cases and reconstruct events from dated documents. For example, I check the dates of contracts against technical reports and product releases before attributing a role to a supplier. My other methods include structured interviews, financial modelling and data analysis in Python and SQL.</p>
+    <p>When comparing projects, I check the dates of contracts against technical reports and software releases to work out when each supplier got involved. I also conduct structured interviews, build financial models and analyse data in Python and SQL.</p>
   </section>
   <section id="teaching">
     <h2>Teaching and talks</h2>
     <article>
       <h3>Part-time lecturer · Moscow Aviation Institute</h3>
       <p class="when">October 2024 – April 2025</p>
-      <p>I taught <em>Management of IT Innovation</em> and <em>Information Management</em>. I wrote five teaching cases, including one asking who should take responsibility when an automated recruitment tool recommends rejecting an applicant.</p>
-      <p>I also mentored student founders as they built prototypes. I introduced a student logistics team to an investor who provided €30,000 in early funding.</p>
+      <p>For my courses in <em>Management of IT Innovation</em> and <em>Information Management</em>, I wrote five teaching cases. One asked students who should take responsibility if an automated hiring tool recommended rejecting an applicant.</p>
+      <p>I mentored student founders as they built prototypes. An investor I introduced to one of the teams provided €30,000 for their logistics venture.</p>
     </article>
     <h3>Selected talks · 2024–2025</h3>
     <ul class="talks">
@@ -314,40 +314,40 @@
     <article>
       <h4>Research training in World Economy</h4>
       <p class="when">Diplomatic Academy / MGIMO University</p>
-      <p>My research examines how Russian IT companies enter Gulf markets and how sanctions affect their choice of partners and routes to market.</p>
+      <p>My research centres on how Russian IT firms enter Gulf markets and how sanctions affect their choice of local partners.</p>
     </article>
     <article>
       <h4>Master’s degree in Management, with distinction</h4>
       <p class="when">Moscow Aviation Institute · 2021–2024</p>
-      <p>I specialised in Economic Security Management in the Department of Management of High-Technology Enterprises. For my thesis, I interviewed S7 Airlines staff and analysed Aeroflot’s booking process. I built a five-year cash flow model in Python to assess how inflation would affect the value of a software investment.</p>
-      <p>After graduation I continued supervised research at the institute on Russian high-technology industries and the digital economy.</p>
+      <p>I specialised in Economic Security Management in the Department of Management of High-Technology Enterprises. My thesis drew on interviews with S7 Airlines staff and an analysis of Aeroflot’s booking process. Using Python, I built a five-year cash flow model to test how inflation would affect the value of a software investment.</p>
+      <p>After graduation, I stayed on at the institute to conduct supervised research on Russian high-technology industries and the digital economy.</p>
     </article>
     <article>
       <h4>Bachelor’s degree in Ecology and Environmental Management</h4>
       <p class="when">Moscow Aviation Institute · 2017–2021</p>
-      <p>I studied environmental safety in aviation. My thesis examined ways to protect air quality around airports.</p>
+      <p>I focused on environmental safety in aviation and wrote my thesis on protecting air quality around airports.</p>
     </article>
     <h3 class="group">Professional experience</h3>
     <article>
       <h4>Founder and CEO · WS Global (WebSiberia)</h4>
-      <p>I lead software projects for clients in Russia, Kazakhstan and the UAE. My team has built university services, accommodation management systems and e-commerce platforms. I led a team of ten that delivered a broadcaster’s web and mobile streaming service in eight months.</p>
-      <p>For a recruitment project, I built a document processing pipeline and connected it to the client’s candidate database. I trained managers to check the system’s recommendations before making hiring decisions.</p>
+      <p>At WS Global, I lead software projects for clients in Russia, Kazakhstan and the UAE. We build online services for universities, accommodation management systems and e-commerce platforms. For one broadcaster, my team of ten built a web and mobile streaming service in eight months.</p>
+      <p>On a recruitment project, I built a document processing pipeline and connected it to the company’s candidate database. Part of my job was to train hiring managers to check the system’s recommendations before acting on them.</p>
     </article>
     <article>
       <h4>Deputy Director for Digitalisation · RUDN University</h4>
       <p class="when">Vinogradov University Clinical Centre · March 2025 – February 2026</p>
-      <p>I led the introduction of a system for patient registration, scheduling and clinical records. I worked with clinicians to identify routine paperwork that we could automate, prepared the digitalisation budget and negotiated requirements with suppliers.</p>
-      <p>I previously headed the centre’s Coordination Department from January to March 2025.</p>
+      <p>I oversaw the introduction of a system for patient registration, appointments and clinical records. Clinicians helped identify routine paperwork we could automate. I also prepared the digitalisation budget and negotiated requirements with suppliers.</p>
+      <p>From January to March 2025, I headed the centre’s Coordination Department.</p>
     </article>
     <article>
       <h4>Co-founder · Ugolok (Nook)</h4>
       <p class="when">2022–2025</p>
-      <p>I co-founded an accommodation booking platform and developed hotel management software with operators. The platform grew to about 20,000 properties in its direct inventory. I raised €250,000 from hotel investors and later sold my remaining stake.</p>
+      <p>At Ugolok, we worked with hotel operators to develop software for managing their properties. Our booking platform grew to include about 20,000 properties in its direct inventory. I raised €250,000 from hotel investors and later sold my remaining stake.</p>
     </article>
   </section>
   <section id="contact">
     <h2>Contact</h2>
-    <p>I welcome research collaborations and enquiries about funded PhD opportunities starting in 2027, particularly in the political economy of technology, innovation and organisation studies.</p>
+    <p>Please email me if you’d like to discuss a research collaboration or see my CV. I’m also looking for a funded PhD position starting in 2027, particularly in the political economy of technology, innovation or organisation studies.</p>
     <dl class="references">
       <div><dt>Research and CV</dt><dd><a href="mailto:aregvarda@gmail.com">aregvarda@gmail.com</a></dd></div>
       <div><dt>TechDep</dt><dd><a href="mailto:vardanian@techdep.org">vardanian@techdep.org</a></dd></div>
